@@ -1,0 +1,2 @@
+# Assessing-the-Impact-of-Urban-Air-Pollution-on-Brain-Lung-Tumour-Incidence-Across-Major-UK-Cities
+Analysing air pollution and weather data across UK cities to identify correlations with health outcomes, including lung and brain tumour incidence. Applied machine learning and data science techniques to extract insights from large-scale environmental and EHR datasets for research and public health planning.
